@@ -1,0 +1,29 @@
+HR Analytics Dashboard
+
+Tool: Power BI
+
+## Business Question
+How can HR data be presented clearly so that employee and hiring indicators are easy to monitor and understand?
+
+## Dashboard Features
+- Interactive Power BI dashboard with two report pages: **Attrition** and **Talent Acquisition**
+- Employee and hiring indicators (KPI cards) for quick monitoring
+- Analysis by department and job role
+- Charts and filters to make exploring the data easy
+- Clean, organized layout so the indicators are understood faster
+
+## Key Metrics
+- Voluntary and involuntary exits (Attrition page)
+- Average pulse score and number of high-risk employees
+- Hiring indicators: hire rate, offer acceptance rate, time to fill, cost per hire (Talent Acquisition page)
+- [Confirm exact values from your dashboard]
+
+## Key Insights
+- highest voluntary attrition is in engineering: 2.8k over the last six years 
+- highest reason for voluntary attrition is a better offer 
+- best-performing hiring source is LinkedIn 
+- hr should offer better salaries as most departments show below-market pay, espacially hr and engineering 
+
+## Tools Used
+Power BI (data modeling, interactive charts, filters)
+
